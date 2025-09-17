@@ -6,11 +6,8 @@ export default function Contact (){
     <div>
         <div className=" w-[375px] md:w-[768px] bg-emerald-100 lg:w-full "> 
             <div className="text-center p-20 lg:px-44 lg:pb-10">
-                <h1 className="text-3xl font-sans fade-in">Samia Javed Front-end Developer.</h1>
-                <p className="mt-6 text-sm fade-in">I started my journey of being an AI Engineer in february 2024 in GIAIC, before that i was working in the field of 
-                    fine arts, when i join tech field it was a bit difficult for me to learn without any mentor or even any guidence.
-                but as the time went by, each day was challenging for me but i have not given up till now and InshaAllah 
-                    i will cross the finish line.  
+                <h1 className="text-4xl font-sans fade-in">Samia Javed Front-end Developer.</h1>
+                <p className="mt-6 text-sm fade-in">get in touch with 
                 </p>
             </div>
 
@@ -35,7 +32,7 @@ export default function Contact (){
                                 <input placeholder="abc@gmail.com" id="email" name="email" autoComplete="on" className="lg:w-[528px] lg:h-[60px] h-[50px] w-[300px]  rounded-[10px] pl-4 border"/>
                                 <h1 className="my-4 font-medium text-base"> Message</h1>
                                 <textarea placeholder="Hi! i'd like to ask about" id="message" name="message" className="lg:w-[528px] lg:h-[120px] h-[80px] w-[300px]  pl-4 rounded-[10px] border"></textarea>
-                                <button type="button" className='fade-in text-teal-900 hover:text-teal-700 border-teal-900 border-2 font-bold  pt-2  px-7  py-2  rounded-[5px] mt-7  w-[237px] h-[52px] '>Submit </button>
+                                <button type="button"  className='fade-in text-teal-900 hover:text-teal-700 border-teal-900 border-2 font-bold  pt-2  px-7  py-2  rounded-[5px] mt-7  w-[237px] h-[52px] '>Submit </button>
 
                             </form>
                         </div>
