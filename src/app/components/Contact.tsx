@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function Contact (){
     return(
     <div>
-        <div className=" w-[375px] md:w-[768px] bg-emerald-100 lg:w-full "> 
+        <div className="text-black w-[375px] md:w-[768px] bg-emerald-100 lg:w-full "> 
             <div className="text-center p-20 lg:px-44 lg:pb-10">
                 <h1 className="text-4xl font-sans fade-in">Samia Javed Front-end Developer.</h1>
                 <p className="mt-6 text-sm fade-in">get in touch with 

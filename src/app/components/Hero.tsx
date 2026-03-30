@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function about(){
     return(
         <div >
-            <div className="fixed z-[-1] lg:w-[100vw] w-[100vw] h-[100vh] md:w-[768px] " >
+            <div className="text-black fixed z-[-1] lg:w-[100vw] w-[100vw] h-[100vh] md:w-[768px] " >
             <Image src={"/images/background.jpg"} alt=" background image" fill style={{ objectFit: 'cover' }}/>   
             </div>
 

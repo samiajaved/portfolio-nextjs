@@ -26,7 +26,7 @@ const skillsData: Skill[] = [
 
 export default function Skills() {
     return (
-        <section className="p-4 md:p-20 bg-gradient-to-r from-emerald-400/50 via-teal-300/50 to-lime-200/50">
+        <section className=" text-black p-4 md:p-20 bg-gradient-to-r from-emerald-400/50 via-teal-300/50 to-lime-200/50">
             <h1 className="text-center font-sans text-3xl mb-4">Skills Overview</h1>
             <p className="p-4 text-center">I have hands-on experience building fully functional websites using front-end and back-end with tools like Clerk, Sanity, and Stripe.</p>
 
